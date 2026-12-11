@@ -1,5 +1,7 @@
 # Page Replacement Simulator
 
+> CSE323 · Operating Systems Design · North South University
+
 A **CSE323 Operating Systems Design** project that simulates demand paging in virtual memory. FIFO, LRU, Optimal and CLOCK page-replacement algorithms run **concurrently on separate threads** over the same page reference string, with full frame-by-frame trace tables and hit-ratio comparison.
 
 ## Short Introduction
@@ -59,6 +61,3 @@ Best performer on this string: OPT (9 page faults)
 
 - **C (C11)** with POSIX threads
 
-## Screenshots
-
-*(add a screenshot of the trace table here)*
